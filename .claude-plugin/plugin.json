@@ -1,0 +1,7 @@
+{
+  "name": "crawl4ai",
+  "description": "Self-hosted web scraping and crawling via Crawl4AI MCP server. Exposes scrape, crawl, crawl_site, and crawl_sitemap tools. Free Firecrawl alternative.",
+  "version": "1.0.0",
+  "author": "Markus Useche / NYC Tailblazers",
+  "homepage": "https://github.com/sadiuysal/crawl4ai-mcp-server"
+}
